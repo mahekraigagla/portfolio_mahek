@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahek Raigagla | AI & Computer Engineer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="terminal-loader">
+            <div class="terminal-header">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            </div>
+            <div class="terminal-body">
+                <div id="loader-output"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3D Particle Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navbar Removed -->
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero">
+            <div class="hero-content">
+                <p class="greeting">👋 HELLO! I AM MAHEK</p>
+                <h1 class="hero-title">
+                    COMPUTER<br>
+                    ENGINEER
+                </h1>
+                <div class="hero-tagline">
+                    <span class="hero-sub">& creator of</span><br>
+                    <span class="hero-many">Many things....</span>
+                </div>
+                <p class="hero-desc" style="max-width: 700px; margin: 0 auto 35px; color: var(--text-light); font-size: 1.15rem; line-height: 1.6;">
+                    Currently pursuing a B.Tech in Computer Engineering at KJ Somaiya Institute of Technology, I enjoy building systems at the intersection of AI, data, and full-stack development. Through internships, hackathons, and personal projects, I’ve developed solutions ranging from AI health platforms and smart attendance systems to data-driven forecasting models.
+                </p>
+                
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/mahek-raigagla-2057b4290/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/mahekraigagla" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:mraigagla1@gmail.com" onclick="navigator.clipboard.writeText('mraigagla1@gmail.com'); alert('Email address copied to clipboard: mraigagla1@gmail.com');"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Stickers -->
+            <div class="hero-stickers">
+                <div class="ns-sticker s1" data-speed="1.2">
+                    <span class="sticker-text">I DESIGN</span>
+                </div>
+                <div class="ns-sticker s2" data-speed="-1.5">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div class="ns-sticker s3" data-speed="2.0">
+                    <i class="fa-brands fa-python" style="color:#eab308"></i>
+                </div>
+                <div class="ns-sticker s4" data-speed="-0.8">
+                    <i class="fa-solid fa-laptop-code" style="color:#ef4444"></i>
+                </div>
+                <div class="ns-sticker s5" data-speed="1.5">
+                    <img src="https://em-content.zobj.net/source/apple/354/robot_1f916.png" width="40" alt="robot">
+                </div>
+                <div class="ns-sticker s6" data-speed="-1.2">
+                    <img src="https://em-content.zobj.net/source/apple/354/rocket_1f680.png" width="40" alt="rocket">
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="fade-in">
+            <h2 class="section-title">Selected <span class="title-highlight">Work</span></h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-id="1">
+                    <h3 class="project-title">HackTrack – <span class="text-green italic-serif">AI Hackathon</span> Platform.</h3>
+                    <div class="tags">
+                        <span>React.js</span><span>Tailwind CSS</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>NLP</span><span>Computer Vision</span><span>GitHub API</span><span>JWT</span>
+                    </div>
+                    <div class="project-image-container bg-green">
+                        <div class="project-mockup">
+                            <h4>Hackathon Management Platform</h4>
+                            <p>Built an AI-powered platform that streamlines hackathon team registration, project submissions, and evaluation. The system analyzes project descriptions, UI screenshots, and GitHub repositories to help organizers efficiently shortlist high-quality projects.</p>
+                            <button class="view-work-btn hover-target">Click to know more <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-id="2">
+                    <h3 class="project-title">Disease Prediction & <span class="text-purple italic-serif">Medical</span> System.</h3>
+                    <div class="tags">
+                        <span>Python</span><span>Flask</span><span>scikit-learn</span><span>Random Forest</span><span>Pandas</span><span>NumPy</span><span>HTML</span><span>CSS</span><span>Bootstrap</span>
+                    </div>
+                    <div class="project-image-container bg-purple">
+                        <div class="project-mockup">
+                            <h4>Medical Recommendation System</h4>
+                            <p>Developed an AI-powered chatbot that predicts diseases based on user symptoms using a Random Forest model and provides personalized health recommendations including medications, diet plans, exercise routines, and preventive guidance.</p>
+                            <button class="view-work-btn hover-target">Click to know more <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-id="3">
+                    <h3 class="project-title">WasteNot – <span class="text-blue italic-serif">Food Donation</span> Platform.</h3>
+                    <div class="tags">
+                        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>REST APIs</span>
+                    </div>
+                    <div class="project-image-container bg-blue">
+                        <div class="project-mockup">
+                            <h4>Food Donation Platform</h4>
+                            <p>Built a full-stack web platform connecting food donors with NGOs to reduce food waste. The system allows users to create, accept, and track donations from request to successful delivery.</p>
+                            <button class="view-work-btn hover-target">Click to know more <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-id="4">
+                    <h3 class="project-title">Presence+ Smart <span class="text-green italic-serif">Attendance</span> System.</h3>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Face API</span><span>GPS API</span>
+                    </div>
+                    <div class="project-image-container bg-green">
+                        <div class="project-mockup">
+                            <h4>Smart Attendance System</h4>
+                            <p>Developed a smart attendance system using facial recognition with liveness detection, QR verification, and GPS validation to prevent proxy attendance and ensure secure attendance tracking.</p>
+                            <button class="view-work-btn hover-target">Click to know more <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-id="5">
+                    <h3 class="project-title">Pariwar+ – AI <span class="text-purple italic-serif">Family Health</span>.</h3>
+                    <div class="tags">
+                        <span>Python</span><span>Flask</span><span>React.js</span><span>NLP</span><span>Transformers</span><span>OpenCV</span><span>Face API</span>
+                    </div>
+                    <div class="project-image-container bg-purple">
+                        <div class="project-mockup">
+                            <h4>AI Health Management Platform</h4>
+                            <p>Created an AI-powered health platform for managing family medical records with features like disease prediction, report summarization, and intelligent health insights.</p>
+                            <button class="view-work-btn hover-target">Click to know more <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-id="6">
+                    <h3 class="project-title">Structural Mobility <span class="text-blue italic-serif">Optimization</span>.</h3>
+                    <div class="tags">
+                        <span>Python</span><span>Statsmodels</span><span>Time-Series Analysis</span><span>SARIMAX</span>
+                    </div>
+                    <div class="project-image-container bg-blue">
+                        <div class="project-mockup">
+                            <h4>Mobility Optimization Model</h4>
+                            <p>Analyzed 15,000+ mobility records and developed a SARIMAX forecasting model to detect demand shifts and optimize urban transport capacity.</p>
+                            <button class="view-work-btn hover-target">Click to know more <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="fade-in">
+            <div class="about-container">
+                <h2 class="section-title">Little bit about <span class="title-highlight">me</span></h2>
+                
+                <div class="pill-location">
+                    Currently at Mumbai, India 🏛️
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3 class="about-heading">I'm Mahek Raigagla</h3>
+                        
+                        <p>A builder at heart and an engineer by training. I enjoy turning complex ideas into real, working systems rather than leaving them as ideas in theory.</p>
+                        
+                        <p>I'm a Computer Engineering student at KJ Somaiya Institute of Technology, passionate about building systems at the intersection of AI, data, and software engineering.</p>
+                        
+                        <p>My projects span AI-powered health systems, computer vision applications, full-stack platforms, and data-driven forecasting models, all focused on solving practical real-world problems.</p>
+                        
+                        <p>Through internships, hackathons, and personal projects, I’ve learned that the best way to grow as an engineer is by building real systems and continuously improving them.</p>
+
+                        <h3 class="about-subheading">Side Quests</h3>
+                        <p>I enjoy participating in hackathons and technical competitions where I can build fast, experiment with new ideas, and solve real problems under pressure. These experiences have helped me sharpen my problem-solving skills and collaborate effectively in high-intensity environments.</p>
+                        
+                        <ul class="achievements-list">
+                            <li>National Finalist — DECODE X 2026</li>
+                            <li>National Finalist — CodeDivas 2025</li>
+                            <li>Top 12 Finalist — Artemis Frontend Design Hackathon</li>
+                        </ul>
+                        
+                        <p style="margin-top: 15px;">Outside of coding, I enjoy exploring emerging technologies, building creative side projects, and constantly learning something new.</p>
+                    </div>
+                    
+                    <div class="about-right-side">
+                        <div class="about-image">
+                            <img src="profile.jpg" alt="Mahek Portrait">
+                        </div>
+                        
+                        <!-- Interactive Developer Terminal -->
+                        <div class="dev-terminal">
+                            <div class="terminal-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="terminal-title">mahek@kjsit:~</span>
+                            </div>
+                            <div class="terminal-body" id="terminal-body">
+                                <p><span class="prompt">mahek@kjsit:~$</span> <span class="typing-text">./run_hobbies.sh --verbose</span></p>
+                                <div class="terminal-output" id="terminal-output"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & EDUCATION SECTION -->
+        <section id="experience" class="fade-in" style="margin-top: 100px; padding-top: 40px; border-top: 1px solid #e5e7eb;">
+            <h2 class="section-title">Experience & <span class="title-highlight">Education Journey</span></h2>
+            
+            <div class="journey-grid">
+                <!-- Experience Column -->
+                <div class="journey-column">
+                    <h3 class="journey-title"><i class="fa-solid fa-briefcase"></i> Experience</h3>
+                    
+                    <div class="journey-card">
+                        <div class="journey-header">
+                            <h4>Software Development Engineer Intern</h4>
+                            <span class="journey-date">Apr 2025 – May 2025</span>
+                        </div>
+                        <p class="journey-company">Bluestock Fintech — Mumbai, Maharashtra</p>
+                        <p class="journey-tech"><strong>Tech Stack:</strong> React.js, JavaScript, HTML, CSS, REST APIs, GitHub</p>
+                        <p class="journey-desc">Developed a responsive IPO tracking web application that displays real-time IPO data, company details, and embedded RHP/DRHP documents. Built reusable UI components and collaborated with the development team using GitHub for version control, testing, and performance improvements.</p>
+                    </div>
+
+                    <div class="journey-card">
+                        <div class="journey-header">
+                            <h4>Software Development Engineer Intern</h4>
+                            <span class="journey-date">Jan 2025 – May 2025</span>
+                        </div>
+                        <p class="journey-company">Damini’s Yoga — Mumbai, Maharashtra</p>
+                        <p class="journey-tech"><strong>Tech Stack:</strong> React.js, Node.js, Express.js, MongoDB, JavaScript, HTML, CSS, REST APIs</p>
+                        <p class="journey-desc">Developed a full-stack yoga and wellness platform with course enrollment, live class scheduling, and community features. Implemented a messaging and notification system for sharing class updates, videos, announcements, and yoga resources with students.</p>
+                    </div>
+                </div>
+
+                <!-- Education Column -->
+                <div class="journey-column">
+                    <h3 class="journey-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    
+                    <div class="journey-card">
+                        <div class="journey-header">
+                            <h4>B.Tech in Computer Engineering</h4>
+                            <span class="journey-date">May 2023 – May 2027</span>
+                        </div>
+                        <p class="journey-company">KJ Somaiya Institute of Technology — Mumbai, Maharashtra</p>
+                        <p class="journey-desc">Focused on software development, AI, and data-driven systems through academic projects and coursework.</p>
+                    </div>
+
+                    <div class="journey-card">
+                        <div class="journey-header">
+                            <h4>Higher Secondary Certificate (HSC)</h4>
+                            <span class="journey-date">May 2021 – May 2023</span>
+                        </div>
+                        <p class="journey-company">Wilson College — Mumbai, Maharashtra</p>
+                        <p class="journey-desc">Completed higher secondary education with a focus on science and mathematics.</p>
+                    </div>
+
+                    <div class="journey-card">
+                        <div class="journey-header">
+                            <h4>Secondary School Certificate (SSC)</h4>
+                            <span class="journey-date">May 2011 – May 2021</span>
+                        </div>
+                        <p class="journey-company">The Blossom Sunderbai Thackersey St. English High School — Mumbai, Maharashtra</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="fade-in">
+            <h2 class="section-title">What I <span class="title-highlight">Know</span></h2>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon icon-yellow">JS</div>
+                    <div class="skill-info">
+                        <h4>Languages</h4>
+                        <p>Python, JavaScript, HTML, CSS, SQL, C++</p>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon icon-blue"><i class="fa-brands fa-python"></i></div>
+                    <div class="skill-info">
+                        <h4>Machine Learning & AI</h4>
+                        <p>NLP, Computer Vision, Random Forest, Time-Series Analysis, SARIMAX, Face API</p>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon icon-cyan"><i class="fa-brands fa-react"></i></div>
+                    <div class="skill-info">
+                        <h4>Frameworks</h4>
+                        <p>React.js, Node.js, Express.js, Flask, Tailwind CSS, Bootstrap, Scikit-learn, OpenCV</p>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon icon-gray"><i class="fa-solid fa-database"></i></div>
+                    <div class="skill-info">
+                        <h4>Data Tools & Databases</h4>
+                        <p>MongoDB, Pandas, NumPy, Statsmodels, MySQL</p>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon icon-dark"><i class="fa-brands fa-github"></i></div>
+                    <div class="skill-info">
+                        <h4>Developer Tools</h4>
+                        <p>Git, GitHub, REST APIs, GitHub API, VS Code</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="fade-in">
+            <div class="contact-box">
+                <h2 class="serif-text">Ready to build something <span class="italic-serif text-accent">great?</span></h2>
+                <p>I am currently open for opportunities, internships, and collaborations.</p>
+                <div class="contact-actions">
+                    <a href="mailto:mraigagla1@gmail.com" class="btn-primary hover-target" onclick="navigator.clipboard.writeText('mraigagla1@gmail.com'); alert('Email address copied to clipboard: mraigagla1@gmail.com');">Say Hello <i class="fa-solid fa-paper-plane"></i></a>
+                    <div class="social-links-footer">
+                        <a href="https://linkedin.com/in/mahek-raigagla-2057b4290/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/mahekraigagla" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <footer>
+                <p>&copy; 2026 Mahek Raigagla. Crafted with passion.</p>
+            </footer>
+        </section>
+    </main>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-body-content">
+                <!-- Data injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
